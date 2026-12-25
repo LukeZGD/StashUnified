@@ -29,6 +29,7 @@ void loadDatabase(){
 		@"cydia-lproj",
 		@"cydia",
 		@"xyz.willy.zebra",
+		@"com.koutsie.melder",
 		@"darwintools",
 		@"debianutils",
 		@"org.thebigboss.repo.icons",
